@@ -1,18 +1,39 @@
 {
-  "gerado_em": "28/11/2026 16:47",
+  "gerado_em": "29/11/2026 05:27",
   "resumo": {
     "total": 60,
-    "novas": 20,
+    "novas": 4,
     "aumentou": 0,
-    "excelentes": 2,
+    "excelentes": 3,
     "cartoes": 0,
     "compras": 6,
     "transferencias": 3
   },
   "promocoes": [
     {
+      "chave": "pontos pra voar::pontos, milhas e viagens: participe do bate-papo ppv",
+      "data_coleta": "2026-11-29 05:27:54",
+      "empresa": "Necessita verificacao",
+      "programa": "Necessita verificacao",
+      "tipo": "Necessita verificacao",
+      "descricao": "Pontos, milhas e viagens: participe do Bate-Papo PPV",
+      "bonus_pct": 100,
+      "pontos_por_real": null,
+      "gasto_minimo": null,
+      "nota": 100,
+      "necessita_clube": null,
+      "necessita_cartao": null,
+      "necessita_cadastro": null,
+      "data_publicacao": "Sat, 28 Nov 2026 21:00:45 +0000",
+      "classificacao": "🔥 EXCELENTE",
+      "prioridade": 1,
+      "link": "https://pontospravoar.com/pontos-milhas-viagens-participe-bate-papo-ppv/",
+      "fonte": "Pontos pra Voar",
+      "status": "🆕 NOVA PROMOCAO"
+    },
+    {
       "chave": "passageiro de primeira::transfira pontos esfera + dinheiro para azul  milheiro a partir de r$ 11,67",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Esfera, Azul Fidelidade, Azul",
       "programa": "Esfera",
       "tipo": "Transferencia bonificada",
@@ -33,7 +54,7 @@
     },
     {
       "chave": "passageiro de primeira::resgate produtos no shopping azul com ate 80% de desconto",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Compra bonificada",
@@ -54,7 +75,7 @@
     },
     {
       "chave": "passageiro de primeira::prorrogado! aproveite 60% off para entrar no mundo avios",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Avios",
       "programa": "Avios",
       "tipo": "Clube / assinatura",
@@ -71,11 +92,11 @@
       "prioridade": 2,
       "link": "https://passageirodeprimeira.com/black-da-udm-aproveite-60-off-para-entrar-no-mundo-avios/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::compre pontos na blackissima da esfera com ate 55% de desconto com o cupom do ppv",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Esfera",
       "programa": "Esfera",
       "tipo": "Necessita verificacao",
@@ -96,7 +117,7 @@
     },
     {
       "chave": "pontos pra voar::ainda da tempo! aproveite a black friday do ppv e assine o grupo de emissoes com ate 50% off",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Clube / assinatura",
@@ -113,11 +134,11 @@
       "prioridade": 3,
       "link": "https://pontospravoar.com/ainda-tempo-aproveite-black-friday-ppv-assine-grupo-emissoes-ate-50-porcento-off/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::black friday all accor! novos hoteis ibis budget a partir de r$ 109",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Accor",
       "programa": "Accor",
       "tipo": "Necessita verificacao",
@@ -134,11 +155,11 @@
       "prioridade": 3,
       "link": "https://pontospravoar.com/black-friday-all-accor-novos-hoteis-ibis-budget-109-reais/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::black friday all accor! hoteis ibis budget pelo interior de sao paulo com diarias a partir de r$ 94",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Accor",
       "programa": "Accor",
       "tipo": "Necessita verificacao",
@@ -158,12 +179,12 @@
       "status": ""
     },
     {
-      "chave": "passageiro de primeira::prorrogado! 50% off nos alertas do pp (o maior desconto do ano!)",
-      "data_coleta": "2026-11-28 16:47:52",
+      "chave": "passageiro de primeira::ultima chance! 50% off nos alertas do pp (o maior desconto do ano!)",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
-      "descricao": "PRORROGADO! 50% OFF nos Alertas do PP (o maior desconto do ano!)",
+      "descricao": "ÚLTIMA CHANCE! 50% OFF nos Alertas do PP (o maior desconto do ano!)",
       "bonus_pct": 50,
       "pontos_por_real": null,
       "gasto_minimo": null,
@@ -171,7 +192,7 @@
       "necessita_clube": null,
       "necessita_cartao": null,
       "necessita_cadastro": null,
-      "data_publicacao": "Sat, 28 Nov 2026 15:26:59 +0000",
+      "data_publicacao": "Sun, 29 Nov 2026 00:49:55 +0000",
       "classificacao": "🟡 BOA",
       "prioridade": 3,
       "link": "https://passageirodeprimeira.com/e-black-50-off-o-maior-desconto-da-historia-dos-alertas-do-pp/",
@@ -180,7 +201,7 @@
     },
     {
       "chave": "passageiro de primeira::voe para barcelona em executiva por r$ 3.874 + taxas com a livelo  confira o passo a passo",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo, TAP",
       "programa": "Livelo",
       "tipo": "Necessita verificacao",
@@ -197,11 +218,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::azul viagens oferece cupons de ate 30% de desconto em reservas de pacotes, hoteis e carros",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -218,11 +239,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupons-de-ate-25-de-desconto-em-reservas-de-pacotes-hoteis-e-carros/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::ida e volta entre sao paulo e buenos aires em executiva por r$ 3.595 + taxas com a livelo",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -243,7 +264,7 @@
     },
     {
       "chave": "passageiro de primeira::livelo oferece ida e volta para lisboa em executiva por r$ 6.273 + taxas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -264,7 +285,7 @@
     },
     {
       "chave": "passageiro de primeira::livelo oferece 30% de desconto no resgate de passagens em classe executiva",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -285,7 +306,7 @@
     },
     {
       "chave": "passageiro de primeira::ultimos dias! entre no grupo paranaues do pp pagando apenas r$ 13,93/mes",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -306,7 +327,7 @@
     },
     {
       "chave": "passageiro de primeira::black friday all signature xp: planos oferecem ate 90 mil pontos reward e ate 27% off",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Accor, XP",
       "programa": "Accor",
       "tipo": "Clube / assinatura",
@@ -323,11 +344,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::transamerica resort comandatuba all inclusive com mais de 25% de desconto na azul viagens",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Esfera, Azul Fidelidade, Azul",
       "programa": "Esfera",
       "tipo": "Transferencia bonificada",
@@ -348,7 +369,7 @@
     },
     {
       "chave": "passageiro de primeira::confira as melhores ofertas da black friday que seguem valendo!",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo, Azul",
       "programa": "Livelo",
       "tipo": "Compra bonificada",
@@ -368,8 +389,29 @@
       "status": ""
     },
     {
+      "chave": "pontos pra voar::alerta ppv! passagens internacionais a partir de 21 mil milhas smiles + taxas",
+      "data_coleta": "2026-11-29 05:27:54",
+      "empresa": "Smiles",
+      "programa": "Smiles",
+      "tipo": "Necessita verificacao",
+      "descricao": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
+      "bonus_pct": null,
+      "pontos_por_real": null,
+      "gasto_minimo": null,
+      "nota": 0,
+      "necessita_clube": null,
+      "necessita_cartao": null,
+      "necessita_cadastro": null,
+      "data_publicacao": "Sat, 28 Nov 2026 20:00:42 +0000",
+      "classificacao": "⚪ NORMAL",
+      "prioridade": 4,
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "status": "🆕 NOVA PROMOCAO"
+    },
+    {
       "chave": "pontos pra voar::tem video novo no youtube: vale a pena assinar o all signature na black friday pensando em 2027?",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Clube / assinatura",
@@ -386,11 +428,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/all-signature-black-friday-vale-a-pena-2027/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::alerta ppv: emissoes internacionais a partir de 20 mil milhas latam pass",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Necessita verificacao",
@@ -407,11 +449,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/alerta-ppv-emissoes-internacionais-20-mil-milhas-latam-pass/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::camara de sao paulo debate voos apos as 23h em congonhas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -428,11 +470,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/voos-apos-23h-congonhas/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::alerta ppv! resgate passagens na smiles a partir de apenas 3.400 milhas + taxas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -449,11 +491,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::latam friday! resgate passagens a partir de r$ 119 ou 2 mil milhas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -470,11 +512,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::black friday: veja os produtos queridinhos dos nossos grupos",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -491,11 +533,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/black-friday-veja-produtos-queridinhos-nossos-grupos/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::aeromexico tera nova classe executiva e premium economy em suas aeronaves",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -512,11 +554,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/aeromexico-tera-nova-classe-executiva-premium-economy-suas-aeronaves/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::radar ppv! resumo das promocoes de acumulo e transferencia de pontos da black friday!",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Transferencia bonificada",
@@ -537,7 +579,7 @@
     },
     {
       "chave": "pontos pra voar::alerta de passagens ppv: confira 10 resgates a partir de 3.500 pontos azul fidelidade",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Necessita verificacao",
@@ -558,7 +600,7 @@
     },
     {
       "chave": "pontos pra voar::latam friday! ganhe ate 10 milhas por real gasto em compras na polishop",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Compra bonificada",
@@ -579,7 +621,7 @@
     },
     {
       "chave": "pontos pra voar::pink friday! clube livelo essencial oferece 13 mil pontos no 1 mes de assinatura",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -600,7 +642,7 @@
     },
     {
       "chave": "pontos pra voar::so hoje! ganhe ate 14 pontos azul fidelidade por real gasto na renner",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Compra bonificada",
@@ -621,7 +663,7 @@
     },
     {
       "chave": "pontos pra voar::pink friday! faca o upgrade para o clube livelo especial e acumule 104 mil pontos",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -641,12 +683,12 @@
       "status": ""
     },
     {
-      "chave": "pontos pra voar::alerta de passagens ppv: smiles tem resgates a partir de apenas 3.400 milhas!",
-      "data_coleta": "2026-11-28 16:47:52",
+      "chave": "passageiro de primeira::smiles tem passagens para miami a partir de 75 mil milhas + taxas",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
-      "descricao": "Alerta de passagens PPV: Smiles tem resgates a partir de apenas 3.400 milhas!",
+      "descricao": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
       "bonus_pct": null,
       "pontos_por_real": null,
       "gasto_minimo": null,
@@ -654,37 +696,16 @@
       "necessita_clube": null,
       "necessita_cartao": null,
       "necessita_cadastro": null,
-      "data_publicacao": "Fri, 27 Nov 2026 19:00:23 +0000",
+      "data_publicacao": "Sat, 28 Nov 2026 20:40:23 +0000",
       "classificacao": "⚪ NORMAL",
       "prioridade": 4,
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-smiles-resgates-apenas-3400-milhas/",
-      "fonte": "Pontos pra Voar",
-      "status": ""
-    },
-    {
-      "chave": "pontos pra voar::black friday da elo traz descontos na amazon e shopee e ate r$ 1.500 em cashback",
-      "data_coleta": "2026-11-28 16:47:52",
-      "empresa": "Amazon",
-      "programa": "Amazon",
-      "tipo": "Necessita verificacao",
-      "descricao": "Black Friday da Elo traz descontos na Amazon e Shopee e até R$ 1.500 em cashback",
-      "bonus_pct": null,
-      "pontos_por_real": null,
-      "gasto_minimo": 1500,
-      "nota": 0,
-      "necessita_clube": null,
-      "necessita_cartao": null,
-      "necessita_cadastro": null,
-      "data_publicacao": "Fri, 27 Nov 2026 18:30:51 +0000",
-      "classificacao": "⚪ NORMAL",
-      "prioridade": 4,
-      "link": "https://pontospravoar.com/black-friday-da-elo-descontos-amazon-shopee-cashback/",
-      "fonte": "Pontos pra Voar",
-      "status": ""
+      "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "status": "🆕 NOVA PROMOCAO"
     },
     {
       "chave": "passageiro de primeira::otimo preco! voe para madri a partir 53 mil pontos azul + taxas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Necessita verificacao",
@@ -701,11 +722,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::diarias com cafe da manha no curacao marriott beach resort com desconto na black friday marriott",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -722,11 +743,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/diarias-com-cafe-da-manha-no-curacao-marriott-beach-resort-com-desconto-na-black-friday-marriott/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::latam friday oferece passagens promocionais a partir de 2 mil milhas + taxas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -743,11 +764,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/latam-friday-oferece-passagens-promocionais-a-partir-de-2-mil-milhas-taxas/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::mercado livre oferece cupom de ate r$500 de desconto em compras",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Mercado Livre",
       "programa": "Mercado Livre",
       "tipo": "Necessita verificacao",
@@ -764,11 +785,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r500-de-desconto-em-compras/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::chega de varios apps: centralize sua vida financeira global no ecossistema arq",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -789,7 +810,7 @@
     },
     {
       "chave": "passageiro de primeira::receba 24 mil pontos ao assinar o clube livelo essencial  milheiro a partir de r$ 22,45",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -810,7 +831,7 @@
     },
     {
       "chave": "passageiro de primeira::somente hoje! azul fidelidade oferece ate 14 pontos por real na renner",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Compra bonificada",
@@ -831,7 +852,7 @@
     },
     {
       "chave": "passageiro de primeira::alerta de disponibilidade! trecho para orlando a partir de 42 mil milhas latam + taxas",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Necessita verificacao",
@@ -852,7 +873,7 @@
     },
     {
       "chave": "passageiro de primeira::diarias com cafe da manha no sheraton grand rio hotel & resort com desconto na black friday marriott",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -873,7 +894,7 @@
     },
     {
       "chave": "passageiro de primeira::dolar em queda! compre dolar r$ 0,40 mais barato na primeira conversao com acesso ao nomad lounge",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -894,7 +915,7 @@
     },
     {
       "chave": "passageiro de primeira::voe para amsterdam a partir de 52.393 milhas latam pass + taxas o trecho",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Necessita verificacao",
@@ -915,7 +936,7 @@
     },
     {
       "chave": "passageiro de primeira::festival de pontos livelo! ganhe ate 16 pontos por real gasto na centauro e mais parceiros",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Compra bonificada",
@@ -936,7 +957,7 @@
     },
     {
       "chave": "passageiro de primeira::dolar em queda! abra sua conta revolut e ganhe ate r$ 300 de cashback",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -956,29 +977,8 @@
       "status": ""
     },
     {
-      "chave": "passageiro de primeira::mercado livre oferece cupom de ate r$280 de desconto em compras",
-      "data_coleta": "2026-11-28 16:47:52",
-      "empresa": "Mercado Livre",
-      "programa": "Mercado Livre",
-      "tipo": "Necessita verificacao",
-      "descricao": "Mercado Livre oferece cupom de até R$280 de desconto em compras",
-      "bonus_pct": null,
-      "pontos_por_real": null,
-      "gasto_minimo": 1199,
-      "nota": 0,
-      "necessita_clube": null,
-      "necessita_cartao": null,
-      "necessita_cadastro": null,
-      "data_publicacao": "Fri, 27 Nov 2026 15:04:43 +0000",
-      "classificacao": "⚪ NORMAL",
-      "prioridade": 4,
-      "link": "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-r280-de-desconto-em-compras/",
-      "fonte": "Passageiro de Primeira",
-      "status": ""
-    },
-    {
       "chave": "mestre das milhas::mala de rodinha ou mochila de viagem: como avaliar a melhor opcao para o seu estilo",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -999,7 +999,7 @@
     },
     {
       "chave": "mestre das milhas::emitir passagem com milhas para outra pessoa: o que observar antes de resgatar",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1020,7 +1020,7 @@
     },
     {
       "chave": "mestre das milhas::mala de mao para um fim de semana: como levar so o necessario sem passar aperto",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1041,7 +1041,7 @@
     },
     {
       "chave": "mestre das milhas::promocao para a data errada: como nao comprar passagem so porque estava barata",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1062,7 +1062,7 @@
     },
     {
       "chave": "mestre das milhas::passaporte perto de vencer: por que a regra dos seis meses pode atrapalhar sua viagem",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1083,7 +1083,7 @@
     },
     {
       "chave": "mestre das milhas::assistencia especial no aeroporto: como avaliar o atendimento para idosos, gestantes e pessoas com mobilidade reduzida",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1104,7 +1104,7 @@
     },
     {
       "chave": "mestre das milhas::aluguel de carro e programas de fidelidade: como somar pontos e economizar na locacao",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1125,7 +1125,7 @@
     },
     {
       "chave": "mestre das milhas::como dormir melhor em voos longos e chegar descansado ao destino",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1146,7 +1146,7 @@
     },
     {
       "chave": "mestre das milhas::a promocao nao foi cumprida? veja como registrar uma reclamacao do jeito certo",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1167,7 +1167,7 @@
     },
     {
       "chave": "mestre das milhas::perdeu a conexao por causa de atraso no primeiro voo? entenda como funciona a reacomodacao",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1188,7 +1188,7 @@
     },
     {
       "chave": "pontos pra voar::disney com desconto: azul oferece 12% off ou 10% usando pontos",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -1209,7 +1209,7 @@
     },
     {
       "chave": "passageiro de primeira::azul oferece ate 12% de desconto em ingressos disney a partir de 4 dias",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Azul",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -1230,7 +1230,7 @@
     },
     {
       "chave": "passageiro de primeira::disney wish: garanta 10% de desconto em cruzeiro de 3 noites com varanda",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Porto",
       "programa": "Porto",
       "tipo": "Necessita verificacao",
@@ -1247,11 +1247,11 @@
       "prioridade": 5,
       "link": "https://passageirodeprimeira.com/disney-wish-garanta-10-de-desconto-em-cruzeiro-de-3-noites-com-varanda/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::assine o clube livelo e turbine seu acumulo no festival de pontos",
-      "data_coleta": "2026-11-28 16:47:52",
+      "data_coleta": "2026-11-29 05:27:54",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -1268,7 +1268,7 @@
       "prioridade": 5,
       "link": "https://passageirodeprimeira.com/assine-o-clube-livelo-e-turbine-seu-acumulo-no-festival-de-pontos-2/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     }
   ]
 }

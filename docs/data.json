@@ -1,8 +1,8 @@
 {
-  "gerado_em": "05/12/2026 17:11",
+  "gerado_em": "06/12/2026 05:39",
   "resumo": {
     "total": 59,
-    "novas": 18,
+    "novas": 2,
     "aumentou": 0,
     "excelentes": 5,
     "cartoes": 1,
@@ -12,7 +12,7 @@
   "promocoes": [
     {
       "chave": "pontos pra voar::bate-papo ppv: participe da comunidade gratuita sobre pontos, milhas e viagens",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -29,11 +29,11 @@
       "prioridade": 1,
       "link": "https://pontospravoar.com/bate-papo-ppv-participe-comunidade-gratuita-sobre-pontos-milhas-viagens/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::transfira pontos do c6 bank para o azul fidelidade com ate 100% de bonus",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul Fidelidade, Azul, C6 Bank, C6",
       "programa": "Azul Fidelidade",
       "tipo": "Transferencia bonificada",
@@ -50,11 +50,11 @@
       "prioridade": 1,
       "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::voe para montevideu a partir de 7 mil pontos azul ou r$ 99 + taxas",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo, Azul Fidelidade, Azul, Porto",
       "programa": "Livelo",
       "tipo": "Transferencia bonificada",
@@ -75,7 +75,7 @@
     },
     {
       "chave": "passageiro de primeira::ultimo dia! azul fidelidade oferece ate 100% de bonus nas transferencias da livelo",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo, Azul Fidelidade, Azul",
       "programa": "Livelo",
       "tipo": "Transferencia bonificada",
@@ -96,7 +96,7 @@
     },
     {
       "chave": "passageiro de primeira::azul oferece ate 100% de bonus nas transferencias de pontos do c6 bank",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul Fidelidade, Azul, C6 Bank, C6",
       "programa": "Azul Fidelidade",
       "tipo": "Transferencia bonificada",
@@ -117,7 +117,7 @@
     },
     {
       "chave": "passageiro de primeira::livelo oferece ate 56% de desconto na compra de pontos para assinantes do clube  milheiro a partir de r$ 29,88",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -138,7 +138,7 @@
     },
     {
       "chave": "passageiro de primeira::prorrogado! aproveite 50% off no universo aadvantage",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Clube / assinatura",
@@ -159,7 +159,7 @@
     },
     {
       "chave": "passageiro de primeira::chile: reserve sua hospedagem com ate 41% de desconto na hoteis.com",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -179,8 +179,29 @@
       "status": ""
     },
     {
+      "chave": "pontos pra voar::alerta de passagens ppv! confira trechos nacionais a partir de 2.800 pontos + taxas",
+      "data_coleta": "2026-12-06 05:39:20",
+      "empresa": "Necessita verificacao",
+      "programa": "Necessita verificacao",
+      "tipo": "Necessita verificacao",
+      "descricao": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+      "bonus_pct": null,
+      "pontos_por_real": null,
+      "gasto_minimo": null,
+      "nota": 0,
+      "necessita_clube": null,
+      "necessita_cartao": null,
+      "necessita_cadastro": null,
+      "data_publicacao": "Sat, 05 Dec 2026 22:05:02 +0000",
+      "classificacao": "⚪ NORMAL",
+      "prioridade": 4,
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "status": "🆕 NOVA PROMOCAO"
+    },
+    {
       "chave": "pontos pra voar::dica de viagem! 7 vilas charmosas na europa para conhecer de trem",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -197,11 +218,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/vilas-charmosas-europa-de-trem/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::ganhe ate 1.000 pontos esfera com google pay e cartoes santander",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Esfera, Santander",
       "programa": "Esfera",
       "tipo": "Necessita verificacao",
@@ -218,11 +239,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/ganhe-ate-1000-pontos-esfera-com-google-pay-santander/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::tem video novo no youtube: como a inteligencia artificial esta transformando o planejamento de viagens",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -239,11 +260,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/inteligencia-artificial-nas-viagens-tendencias/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::os produtos mais vendidos nos grupos do ppv: veja o que esta fazendo sucesso",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -260,11 +281,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/produtos-mais-vendidos-grupos-ppv-veja-fazendo-sucesso/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::viaje pelo brasil e hospede-se em hoteis mercure a partir de r$ 231",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -281,11 +302,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/viaje-brasil-hospede-se-hoteis-mercure-231-reais/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::review do hotel esplendor by wyndham buenos aires tango  boa localizacao e quartos confortaveis",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -302,11 +323,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/hotel-esplendor-by-wyndham-buenos-aires-tango-boa-localizacao-quartos-confortaveis/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::aeroporto de florianopolis coloca e-gates em operacao e avanca na ampliacao da area internacional",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -323,11 +344,11 @@
       "prioridade": 4,
       "link": "https://pontospravoar.com/aeroporto-florianopolis-coloca-e-gates-operacao-ampliacao-area-internacional/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "pontos pra voar::radar ppv! resumo das promocoes de acumulo e transferencia de pontos do dia 4 de dezembro de 2026",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Transferencia bonificada",
@@ -348,7 +369,7 @@
     },
     {
       "chave": "pontos pra voar::por pouco tempo! resgate passagens pelo brasil na latam a partir de r$ 129",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -369,7 +390,7 @@
     },
     {
       "chave": "pontos pra voar::alerta ppv! passagens internacionais a partir de 7.120 pontos azul fidelidade + taxas",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Necessita verificacao",
@@ -390,7 +411,7 @@
     },
     {
       "chave": "pontos pra voar::natal na livelo! ganhe ate 18 pontos por real em lojas parceiras",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Compra bonificada",
@@ -411,7 +432,7 @@
     },
     {
       "chave": "pontos pra voar::alerta ppv! confira passagens nacionais a partir de 6.500 milhas smiles",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -432,7 +453,7 @@
     },
     {
       "chave": "pontos pra voar::latam aumenta frequencia de voos para auckland, na nova zelandia",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -453,7 +474,7 @@
     },
     {
       "chave": "pontos pra voar::prorrogou! nomad oferece ate 45.000 milhas smiles na 1a conversao",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -474,7 +495,7 @@
     },
     {
       "chave": "pontos pra voar::azul reforca voos para os eua e curacao durante as ferias de verao",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -495,7 +516,7 @@
     },
     {
       "chave": "pontos pra voar::alerta de passagens ppv: america do sul a partir de 21 mil milhas latam pass",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Necessita verificacao",
@@ -515,12 +536,12 @@
       "status": ""
     },
     {
-      "chave": "pontos pra voar::viajar com crianca pequena: o que vale pagar para ter mais conforto?",
-      "data_coleta": "2026-12-05 17:11:24",
+      "chave": "passageiro de primeira::riyadh air revela cabines do a321 com suites de porta na executiva",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
-      "descricao": "Viajar com criança pequena: o que vale pagar para ter mais conforto?",
+      "descricao": "Riyadh Air revela cabines do A321 com suítes de porta na Executiva",
       "bonus_pct": null,
       "pontos_por_real": null,
       "gasto_minimo": null,
@@ -528,16 +549,16 @@
       "necessita_clube": null,
       "necessita_cartao": null,
       "necessita_cadastro": null,
-      "data_publicacao": "Fri, 04 Dec 2026 17:30:35 +0000",
+      "data_publicacao": "Sat, 05 Dec 2026 20:50:06 +0000",
       "classificacao": "⚪ NORMAL",
       "prioridade": 4,
-      "link": "https://pontospravoar.com/viajar-com-crianca-pequena-o-que-vale-pagar-para-ter-mais-conforto/",
-      "fonte": "Pontos pra Voar",
-      "status": ""
+      "link": "https://passageirodeprimeira.com/riyadh-air-revela-cabines-do-a321-com-suites-de-porta-na-executiva/",
+      "fonte": "Passageiro de Primeira",
+      "status": "🆕 NOVA PROMOCAO"
     },
     {
       "chave": "passageiro de primeira::iberia inicia instalacao da starlink nas aeronaves de curto alcance",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -554,11 +575,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/iberia-inicia-instalacao-starlink-aeronaves-curto-alcance/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::taag inaugura novo lounge kalandula em luanda",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -575,11 +596,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/taag-inaugura-novo-lounge-kalandula-em-luanda/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::lufthansa lanca aplicativo que integra seis companhias aereas e funcoes do miles & more",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -596,11 +617,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/lufthansa-lanca-aplicativo-que-integra-seis-companhias-aereas-e-funcoes-do-miles-more/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::etihad guest passa a permitir resgate de milhas em voos domesticos da maldivian",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -617,11 +638,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/etihad-guest-passa-a-permitir-resgate-de-milhas-em-voos-domesticos-da-maldivian/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::bradesco lounge ganha decoracao de natal da livelo em tres aeroportos",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo, Bradesco",
       "programa": "Livelo",
       "tipo": "Necessita verificacao",
@@ -638,11 +659,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/bradesco-lounge-ganha-decoracao-de-natal-da-livelo-em-tres-aeroportos/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::ranking dos melhores cartoes de credito: encontre a opcao ideal para voce",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Cartao de credito",
@@ -659,11 +680,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/ranking-melhores-cartoes-de-credito/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::mercado livre oferece cupom de ate r$500 de desconto em compras",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Mercado Livre",
       "programa": "Mercado Livre",
       "tipo": "Necessita verificacao",
@@ -684,7 +705,7 @@
     },
     {
       "chave": "passageiro de primeira::5 voos nacionais a partir de 6.600 milhas smiles",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -701,11 +722,11 @@
       "prioridade": 4,
       "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::porto a partir de r$ 2.748 ou 192 mil pontos azul + taxas por trecho com passagem cortesia",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul, Porto",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -726,7 +747,7 @@
     },
     {
       "chave": "passageiro de primeira::aeroporto de florianopolis moderniza controle migratorio com novos e-gates para voos internacionais",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -747,7 +768,7 @@
     },
     {
       "chave": "passageiro de primeira::ganhe 50 pontos no mastercard surpreenda gratuitamente",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -768,7 +789,7 @@
     },
     {
       "chave": "passageiro de primeira::missao latam pass: ganhe 1.500 milhas extras ao realizar transferencias bancarias",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "LATAM Pass",
       "programa": "LATAM Pass",
       "tipo": "Transferencia bonificada",
@@ -789,7 +810,7 @@
     },
     {
       "chave": "passageiro de primeira::pay day: livelo oferece ate 12 pontos por real gasto na natura, civitatis, magalu e mais",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo, Magalu",
       "programa": "Livelo",
       "tipo": "Compra bonificada",
@@ -810,7 +831,7 @@
     },
     {
       "chave": "passageiro de primeira::os 10 melhores cartoes de credito para acesso a salas vip em 2026",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -831,7 +852,7 @@
     },
     {
       "chave": "passageiro de primeira::nomad oferece bonus de ate 45 mil milhas smiles para novos clientes",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Clube / assinatura",
@@ -852,7 +873,7 @@
     },
     {
       "chave": "passageiro de primeira::receba ate 100.000 pontos ao assinar o clube livelo especial  milheiro a partir de r$ 22,68",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -873,7 +894,7 @@
     },
     {
       "chave": "passageiro de primeira::5 sugestoes de voos internacionais a partir de 36 mil milhas smiles + taxas",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -894,7 +915,7 @@
     },
     {
       "chave": "passageiro de primeira::confira todos os vencedores do premio passageiro de primeira 2026",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Livelo, LATAM Pass, Azul, Caixa, Nubank",
       "programa": "Livelo",
       "tipo": "Clube / assinatura",
@@ -915,7 +936,7 @@
     },
     {
       "chave": "passageiro de primeira::hora de viajar! trecho para buenos aires a partir de 23 mil milhas smiles + taxas",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Smiles",
       "programa": "Smiles",
       "tipo": "Necessita verificacao",
@@ -936,7 +957,7 @@
     },
     {
       "chave": "mestre das milhas::mala de rodinha ou mochila de viagem: como avaliar a melhor opcao para o seu estilo",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -957,7 +978,7 @@
     },
     {
       "chave": "mestre das milhas::emitir passagem com milhas para outra pessoa: o que observar antes de resgatar",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -978,7 +999,7 @@
     },
     {
       "chave": "mestre das milhas::mala de mao para um fim de semana: como levar so o necessario sem passar aperto",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -999,7 +1020,7 @@
     },
     {
       "chave": "mestre das milhas::promocao para a data errada: como nao comprar passagem so porque estava barata",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1020,7 +1041,7 @@
     },
     {
       "chave": "mestre das milhas::passaporte perto de vencer: por que a regra dos seis meses pode atrapalhar sua viagem",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1041,7 +1062,7 @@
     },
     {
       "chave": "mestre das milhas::assistencia especial no aeroporto: como avaliar o atendimento para idosos, gestantes e pessoas com mobilidade reduzida",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1062,7 +1083,7 @@
     },
     {
       "chave": "mestre das milhas::aluguel de carro e programas de fidelidade: como somar pontos e economizar na locacao",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1083,7 +1104,7 @@
     },
     {
       "chave": "mestre das milhas::como dormir melhor em voos longos e chegar descansado ao destino",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1104,7 +1125,7 @@
     },
     {
       "chave": "mestre das milhas::a promocao nao foi cumprida? veja como registrar uma reclamacao do jeito certo",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1125,7 +1146,7 @@
     },
     {
       "chave": "mestre das milhas::perdeu a conexao por causa de atraso no primeiro voo? entenda como funciona a reacomodacao",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1146,7 +1167,7 @@
     },
     {
       "chave": "pontos pra voar::reserve hoteis ou carros com 15% de desconto em reais ou pontos azul fidelidade",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul Fidelidade, Azul",
       "programa": "Azul Fidelidade",
       "tipo": "Necessita verificacao",
@@ -1163,11 +1184,11 @@
       "prioridade": 5,
       "link": "https://pontospravoar.com/reserve-hoteis-carros-15-porcento-desconto-reais-pontos-azul-fidelidade/",
       "fonte": "Pontos pra Voar",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::azul viagens oferece cupom de 15% de desconto em reservas de hoteis e carros",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul",
       "programa": "Azul",
       "tipo": "Necessita verificacao",
@@ -1187,29 +1208,8 @@
       "status": ""
     },
     {
-      "chave": "passageiro de primeira::muito bom! porto bank oferece cupom de 15% de desconto na amazon",
-      "data_coleta": "2026-12-05 17:11:24",
-      "empresa": "Porto Bank, Porto, Amazon",
-      "programa": "Porto Bank",
-      "tipo": "Necessita verificacao",
-      "descricao": "Muito bom! Porto Bank oferece cupom de 15% de desconto na Amazon",
-      "bonus_pct": 15,
-      "pontos_por_real": null,
-      "gasto_minimo": null,
-      "nota": 15,
-      "necessita_clube": null,
-      "necessita_cartao": null,
-      "necessita_cadastro": null,
-      "data_publicacao": "Fri, 04 Dec 2026 11:00:04 +0000",
-      "classificacao": "🔴 NAO VALE A PENA",
-      "prioridade": 5,
-      "link": "https://passageirodeprimeira.com/muito-bom-porto-bank-oferece-cupom-de-15-de-desconto-na-amazon/",
-      "fonte": "Passageiro de Primeira",
-      "status": ""
-    },
-    {
       "chave": "passageiro de primeira::vai viajar? deixe seu carro na estapar do aeroporto e garanta 10% off",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Necessita verificacao",
       "programa": "Necessita verificacao",
       "tipo": "Necessita verificacao",
@@ -1226,11 +1226,11 @@
       "prioridade": 5,
       "link": "https://passageirodeprimeira.com/vai-viajar-deixe-seu-carro-na-estapar-do-aeroporto-e-garanta-10-off/",
       "fonte": "Passageiro de Primeira",
-      "status": "🆕 NOVA PROMOCAO"
+      "status": ""
     },
     {
       "chave": "passageiro de primeira::azul oferece ate 10% de desconto em passagens no azul pelo mundo",
-      "data_coleta": "2026-12-05 17:11:24",
+      "data_coleta": "2026-12-06 05:39:20",
       "empresa": "Azul, TAP",
       "programa": "Azul",
       "tipo": "Necessita verificacao",

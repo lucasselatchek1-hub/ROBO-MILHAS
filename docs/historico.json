@@ -1,26 +1,5 @@
 [
   {
-    "chave": "passageiro de primeira::emita passagens nacionais na latam a partir de 4.602 milhas + taxas",
-    "data_coleta": "2026-12-13 11:16:03",
-    "empresa": "Necessita verificacao",
-    "programa": "Necessita verificacao",
-    "tipo": "Necessita verificacao",
-    "descricao": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
-    "bonus_pct": null,
-    "pontos_por_real": null,
-    "gasto_minimo": null,
-    "nota": 0,
-    "necessita_clube": null,
-    "necessita_cartao": null,
-    "necessita_cadastro": null,
-    "data_publicacao": "Fri, 11 Dec 2026 17:50:49 +0000",
-    "classificacao": "⚪ NORMAL",
-    "prioridade": 4,
-    "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
-    "fonte": "Passageiro de Primeira",
-    "status": "❌ EXPIRADA"
-  },
-  {
     "chave": "passageiro de primeira::conheca os estacionamentos da estapar em aeroportos do nordeste",
     "data_coleta": "2026-12-13 11:16:03",
     "empresa": "Necessita verificacao",
@@ -10497,6 +10476,27 @@
     "prioridade": 5,
     "link": "https://passageirodeprimeira.com/segue-valendo-receba-ate-us-100-de-cashback-nas-primeiras-conversoes-ao-abrir-sua-conta-nomad/",
     "fonte": "Passageiro de Primeira",
+    "status": "❌ EXPIRADA"
+  },
+  {
+    "chave": "pontos pra voar::praticidade na viagem: hoteis perto de aeroportos a partir de r$ 231",
+    "data_coleta": "2026-12-28 19:13:03",
+    "empresa": "Accor",
+    "programa": "Accor",
+    "tipo": "Necessita verificacao",
+    "descricao": "Praticidade na viagem: hotéis perto de aeroportos a partir de R$ 231",
+    "bonus_pct": null,
+    "pontos_por_real": null,
+    "gasto_minimo": 231,
+    "nota": 0,
+    "necessita_clube": null,
+    "necessita_cartao": null,
+    "necessita_cadastro": null,
+    "data_publicacao": "Sun, 27 Dec 2026 13:00:32 +0000",
+    "classificacao": "⚪ NORMAL",
+    "prioridade": 4,
+    "link": "https://pontospravoar.com/praticidade-viagem-hoteis-perto-aeroportos-231-reais/",
+    "fonte": "Pontos pra Voar",
     "status": "❌ EXPIRADA"
   }
 ]

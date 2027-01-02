@@ -1,26 +1,5 @@
 [
   {
-    "chave": "passageiro de primeira::latam pass lanca novo clube com quatro planos e mudancas nos beneficios",
-    "data_coleta": "2026-12-15 17:06:54",
-    "empresa": "LATAM Pass",
-    "programa": "LATAM Pass",
-    "tipo": "Clube / assinatura",
-    "descricao": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
-    "bonus_pct": null,
-    "pontos_por_real": null,
-    "gasto_minimo": null,
-    "nota": 0,
-    "necessita_clube": true,
-    "necessita_cartao": null,
-    "necessita_cadastro": null,
-    "data_publicacao": "Mon, 14 Dec 2026 19:44:08 +0000",
-    "classificacao": "⚪ NORMAL",
-    "prioridade": 4,
-    "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
-    "fonte": "Passageiro de Primeira",
-    "status": "❌ EXPIRADA"
-  },
-  {
     "chave": "passageiro de primeira::azul fidelidade oferece ate 22 pontos por real gasto na insider e natura",
     "data_coleta": "2026-12-15 17:06:54",
     "empresa": "Azul Fidelidade, Azul",
@@ -10497,6 +10476,27 @@
     "prioridade": 5,
     "link": "https://passageirodeprimeira.com/ultima-chance-de-garantir-ate-us-100-de-cashback-na-nomad/",
     "fonte": "Passageiro de Primeira",
+    "status": "❌ EXPIRADA"
+  },
+  {
+    "chave": "pontos pra voar::planeje sua viagem pelo nordeste com hoteis a partir de r$ 219",
+    "data_coleta": "2027-01-01 16:39:49",
+    "empresa": "Necessita verificacao",
+    "programa": "Necessita verificacao",
+    "tipo": "Necessita verificacao",
+    "descricao": "Planeje sua viagem pelo Nordeste com hotéis a partir de R$ 219",
+    "bonus_pct": null,
+    "pontos_por_real": null,
+    "gasto_minimo": 219,
+    "nota": 0,
+    "necessita_clube": null,
+    "necessita_cartao": null,
+    "necessita_cadastro": null,
+    "data_publicacao": "Thu, 31 Dec 2026 11:02:14 +0000",
+    "classificacao": "⚪ NORMAL",
+    "prioridade": 4,
+    "link": "https://pontospravoar.com/planeje-viagem-nordeste-hoteis-219-reais/",
+    "fonte": "Pontos pra Voar",
     "status": "❌ EXPIRADA"
   }
 ]
